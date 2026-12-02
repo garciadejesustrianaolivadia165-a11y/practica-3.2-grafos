@@ -1,0 +1,10 @@
+{
+  "name": "Practica 3.2 - Grafos (.NET 8)",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:8.0",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-dotnettools.csdevkit"]
+    }
+  },
+  "postCreateCommand": "dotnet restore"
+}
